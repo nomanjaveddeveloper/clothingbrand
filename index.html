@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LUXE — Premium Fashion</title>
+  <meta name="keywords" content="luxe clothing pakistan, luxe threads clothing pakistan, clothes pakistani brands list" >
+  <meta name="description" content="LUXE Clothing — Discover premium fashion crafted with elegance, quality, and timeless style. Elevate your wardrobe with our exclusive luxury collection." />
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">LUX<span>E</span></a>
+
+      <div class="d-flex align-items-center gap-3 d-lg-none">
+        <div class="nav-icons">
+          <a href="#"><i class="fa-regular fa-heart"></i></a>
+          <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+        <button class="navbar-toggler" type="button" id="hamburgerBtn" aria-label="Toggle navigation">
+          <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+          </div>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Men</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Women</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Kids</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Footwear</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons d-none d-lg-flex align-items-center">
+          <a href="#"><i class="fa-regular fa-heart"></i></a>
+          <a href="#"><i class="fa-regular fa-user"></i></a>
+          <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="hero">
+    <div class="float-shape" style="width:400px;height:400px;background:var(--accent);top:10%;right:5%;animation-duration:9s;"></div>
+    <div class="float-shape" style="width:200px;height:200px;background:var(--dark);bottom:15%;left:3%;animation-duration:6s;animation-direction:alternate-reverse;"></div>
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <p class="hero-sub">New Collection 2025</p>
+          <h1 class="hero-title">Wear Your <em>Style</em> With Pride</h1>
+          <p class="hero-desc mt-4">Premium fashion for Men, Women, Kids & Footwear — crafted with elegance, built for the modern world.</p>
+          <div class="d-flex gap-3 flex-wrap mt-5">
+            <a href="#products" class="btn-primary-luxe">Shop Now</a>
+            <a href="#products" class="btn-outline-luxe">Explore</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-image-wrap">
+            <div class="hero-img-card">
+              <span class="hero-badge">New Arrival</span>
+              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&auto=format&fit=crop&q=80" alt="Fashion Hero" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PRODUCTS ═══════════════ -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-label">Our Collections</p>
+        <h2 class="section-title">Explore The Look</h2>
+      </div>
+
+      <div class="category-tabs">
+        <button class="cat-btn active" data-filter="all">All</button>
+        <button class="cat-btn" data-filter="mens">Men's</button>
+        <button class="cat-btn" data-filter="ladies">Ladies</button>
+        <button class="cat-btn" data-filter="kids">Kids</button>
+        <button class="cat-btn" data-filter="shoes">Shoes</button>
+        <button class="cat-btn" data-filter="slippers">Slippers</button>
+      </div>
+
+      <div class="row g-4" id="productsGrid">
+
+        <!-- Men's 1 -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="mens">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag new">New</span>
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&auto=format&fit=crop&q=80" alt="Men's Jacket"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Men's</p>
+              <h5 class="product-name">Premium Slim Jacket</h5>
+              <div class="size-swatches">
+                <div class="size-dot">S</div><div class="size-dot active">M</div><div class="size-dot">L</div><div class="size-dot">XL</div>
+              </div>
+              <p class="product-price mt-2">Rs. 4,500</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Men's 2 -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="mens">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag sale">Sale</span>
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=400&auto=format&fit=crop&q=80" alt="Men's Shirt"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Men's</p>
+              <h5 class="product-name">Classic Oxford Shirt</h5>
+              <div class="size-swatches">
+                <div class="size-dot">S</div><div class="size-dot">M</div><div class="size-dot active">L</div><div class="size-dot">XL</div>
+              </div>
+              <p class="product-price mt-2"><span class="old-price">Rs. 3,200</span>Rs. 2,400</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ladies 1 -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="ladies">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag new">New</span>
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&auto=format&fit=crop&q=80" alt="Ladies Dress"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Ladies</p>
+              <h5 class="product-name">Floral Midi Dress</h5>
+              <div class="size-swatches">
+                <div class="size-dot">XS</div><div class="size-dot active">S</div><div class="size-dot">M</div><div class="size-dot">L</div>
+              </div>
+              <p class="product-price mt-2">Rs. 5,200</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ladies 2 -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="ladies">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&auto=format&fit=crop&q=80" alt="Ladies Top"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Ladies</p>
+              <h5 class="product-name">Silk Blouse Elegant</h5>
+              <div class="size-swatches">
+                <div class="size-dot">XS</div><div class="size-dot">S</div><div class="size-dot active">M</div>
+              </div>
+              <p class="product-price mt-2">Rs. 3,800</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kids 1 -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="kids">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag new">New</span>
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=400&auto=format&fit=crop&q=80" alt="Kids Wear"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Kids</p>
+              <h5 class="product-name">Playful Denim Set</h5>
+              <div class="size-swatches">
+                <div class="size-dot">2Y</div><div class="size-dot active">4Y</div><div class="size-dot">6Y</div><div class="size-dot">8Y</div>
+              </div>
+              <p class="product-price mt-2">Rs. 2,800</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kids 2 -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="kids">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag sale">Sale</span>
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop&q=80" alt="Kids Jacket"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Kids</p>
+              <h5 class="product-name">Cozy Kids Hoodie</h5>
+              <div class="size-swatches">
+                <div class="size-dot">3Y</div><div class="size-dot">5Y</div><div class="size-dot active">7Y</div>
+              </div>
+              <p class="product-price mt-2"><span class="old-price">Rs. 2,000</span>Rs. 1,400</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shoes 1 -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="shoes">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-tag new">New</span>
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&auto=format&fit=crop&q=80" alt="Sneakers"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Shoes</p>
+              <h5 class="product-name">Urban Runner Pro</h5>
+              <div class="size-swatches">
+                <div class="size-dot">40</div><div class="size-dot active">41</div><div class="size-dot">42</div><div class="size-dot">43</div>
+              </div>
+              <p class="product-price mt-2">Rs. 6,500</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slippers -->
+        <div class="col-lg-3 col-md-6 product-item card-appear" data-cat="slippers">
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+              <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400&auto=format&fit=crop&q=80" alt="Slippers"/>
+              <div class="product-overlay"><button class="overlay-btn" onclick="addToCart(this)">Add to Cart</button></div>
+            </div>
+            <div class="product-info">
+              <p class="product-category">Slippers</p>
+              <h5 class="product-name">Comfort Cloud Slides</h5>
+              <div class="size-swatches">
+                <div class="size-dot">38</div><div class="size-dot">39</div><div class="size-dot active">40</div><div class="size-dot">41</div>
+              </div>
+              <p class="product-price mt-2">Rs. 1,800</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROMO BANNER ═══════════════ -->
+  <section class="promo-banner">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-8">
+          <p class="section-label" style="color:var(--accent)">Limited Time Offer</p>
+          <h2>Get Up to <em>50% Off</em><br/>On Selected Items</h2>
+          <p class="mt-3">Don't miss our biggest sale of the season. Shop premium fashion at unbeatable prices — for Men, Women, Kids & Footwear.</p>
+          <a href="#products" class="btn-primary-luxe mt-4" style="animation:none">Shop The Sale</a>
+        </div>
+        <div class="col-lg-4 text-center">
+          <div class="discount-badge mx-auto">
+            <div class="percent">50%</div>
+            <small>Off</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FEATURES ═══════════════ -->
+  <section class="features-section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3 col-6">
+          <div class="feature-card card-appear">
+            <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <h5>Free Delivery</h5>
+            <p>Free shipping on all orders above Rs. 3,000 across Pakistan.</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="feature-card card-appear">
+            <div class="feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
+            <h5>Easy Returns</h5>
+            <p>14-day hassle-free return policy on all products.</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="feature-card card-appear">
+            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h5>Secure Payment</h5>
+            <p>100% secure and encrypted payment processing.</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="feature-card card-appear">
+            <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+            <h5>24/7 Support</h5>
+            <p>Our team is always here to help you anytime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT FORM ═══════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="text-center mb-5">
+            <p class="section-label">Get In Touch</p>
+            <h2 class="section-title">Contact Us</h2>
+          </div>
+          <div class="form-card">
+            <form id="contactForm" novalidate>
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <label class="form-label">Full Name</label>
+                  <input type="text" class="form-control" id="fname" placeholder="Your full name" required minlength="3"/>
+                  <div class="invalid-feedback">Please enter at least 3 characters.</div>
+                  <div class="valid-feedback">Looks good!</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="femail" placeholder="you@email.com" required/>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                  <div class="valid-feedback">Looks good!</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="fphone" placeholder="+92 3XX XXXXXXX" required pattern="[0-9+\s\-]{10,15}"/>
+                  <div class="invalid-feedback">Enter a valid phone number.</div>
+                  <div class="valid-feedback">Looks good!</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Category</label>
+                  <select class="form-select" id="fcategory" required>
+                    <option value="">Select category...</option>
+                    <option>Men's Clothing</option>
+                    <option>Ladies Clothing</option>
+                    <option>Kids Clothing</option>
+                    <option>Shoes</option>
+                    <option>Slippers</option>
+                    <option>Other</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a category.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" id="fmessage" placeholder="Write your message here..." required minlength="10"></textarea>
+                  <div class="invalid-feedback">Message must be at least 10 characters.</div>
+                  <div class="valid-feedback">Looks good!</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-submit">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="brand mb-3">LUX<span>E</span></div>
+          <p style="font-size:0.88rem;line-height:1.8;color:rgba(255,255,255,0.5);">Premium fashion for every occasion. Crafted with passion, delivered with care.</p>
+          <div class="social-links mt-4">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6>Shop</h6>
+          <a href="#">Men's</a>
+          <a href="#">Ladies</a>
+          <a href="#">Kids</a>
+          <a href="#">Shoes</a>
+          <a href="#">Slippers</a>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h6>Help</h6>
+          <a href="#">FAQ</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+          <a href="#">Size Guide</a>
+          <a href="#">Track Order</a>
+        </div>
+        <div class="col-lg-4">
+          <h6>Newsletter</h6>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);margin-bottom:16px;">Subscribe and get 10% off your first order.</p>
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Email address" style="border-radius:50px 0 0 50px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:#fff;padding:12px 18px;"/>
+            <button style="background:var(--accent);color:#fff;border:none;padding:12px 20px;border-radius:0 50px 50px 0;font-size:0.8rem;letter-spacing:1px;cursor:pointer;white-space:nowrap;">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <hr/>
+      <div class="text-center copyright">
+        &copy; 2025 LUXE Fashion. All rights reserved. Designed with ♥ in Pakistan.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scrollTop" title="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+    <div id="cartToast" class="toast align-items-center" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body"><i class="fa-solid fa-bag-shopping me-2"></i> Added to cart successfully!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- Custom JS -->
+  <script src="main.js"></script>
+</body>
+</html>
